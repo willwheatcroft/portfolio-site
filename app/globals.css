@@ -26,5 +26,13 @@ body {
 }
 
 h2 {
-  @apply text-6xl font-bold text-gray-900 mb-4;
+  @apply text-6xl font-bold text-gray-900 mb-4 mt-12;
+}
+
+h3 {
+  @apply text-2xl font-bold;
+}
+
+Project > props.image {
+  @apply w-full h-32 object-cover m-4;
 }

@@ -1,4 +1,6 @@
 import WavingEmoji from '@/components/WavingEmoji';
+import Project from '@/components/Project';
+import test from '@/images/test_img.png';
 
 export default function Home() {
   return (
@@ -35,6 +37,10 @@ export default function Home() {
           <h2>
             Projects
           </h2>
+          <div className="grid grid-cols-2 gap-4">
+            <Project title="Test 1" image={test} />
+            <Project title="Test 2" image={test} />
+          </div>
           
         </section>
         <section id="skills">
